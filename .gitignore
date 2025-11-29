@@ -31,3 +31,5 @@ htmlcov/
 .coverage.*
 coverage.xml
 *.cover
+
+__init__.py
