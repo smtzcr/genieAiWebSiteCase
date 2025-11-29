@@ -18,7 +18,7 @@ genieAiWebSiteCase/
 │   ├── config.py              # Konfigürasyon ayarları
 │   └── driver_factory.py      # WebDriver yönetimi
 ├── screenshots/               # Test ekran görüntüleri
-├── requirements.txt           # Python bağımlılıkları
+├── requirements.txt           # Python paketleri
 ├── .gitignore
 └── README.md
 ```
